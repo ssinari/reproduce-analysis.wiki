@@ -1,3 +1,3 @@
 # Reproducible analysis using docker
 
-Detailed documentation on using docker to create a reproducible analysis.
+The README to this repo gives a step by step procedure to reproduce the analysis recorded in "demo.Rmd". This document will detail some aspects of those steps as well as document my current understanding of how docker works and how it can be used in reproducable research. 
